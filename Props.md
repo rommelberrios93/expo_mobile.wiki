@@ -1,4 +1,5 @@
 ### Props
+```javascript
 
 import React, { Component } from 'react';
 import { AppRegistry, Image } from 'react-native';

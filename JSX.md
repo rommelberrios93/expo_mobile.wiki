@@ -8,9 +8,10 @@ var HelloMessage = React.createClass({
 });
 
 ReactDOM.render(<HelloMessage name="John" />, mountNode);
+```
 
 ### Compiled JS
-
+```javascript
 "use strict";
 
 var HelloMessage = React.createClass({
@@ -27,3 +28,4 @@ var HelloMessage = React.createClass({
 });
 
 ReactDOM.render(React.createElement(HelloMessage, { name: "John" }), mountNode);
+```
